@@ -1,0 +1,17 @@
+streamlit
+pandas
+numpy
+scipy
+python-decouple
+yfinance
+websockets
+websocket-client
+ta
+nltk
+plotly
+kaleido
+requests
+python-dotenv
+colorama
+tabulate
+pillow
